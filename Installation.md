@@ -1,5 +1,5 @@
-Installation:
-python 2.7 is required!
+`Installation:`
+`python 2.7 is required!`
 
-pip install tqdm
-pip install gevent
+`pip install tqdm`
+`pip install gevent`
